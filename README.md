@@ -56,13 +56,13 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 25 October 2026 - To: 01 November 2026
+From: 15 November 2026 - To: 22 November 2026
 
-Total Time: 21 hrs 19 mins
+Total Time: 14 hrs 19 mins
 
-Markdown          5 hrs 57 mins         >>>>>>-------------------   23.64 %
-Java              4 hrs 41 mins         >>>>>--------------------   18.65 %
-Other             3 hrs 51 mins         >>>>---------------------   15.32 %
+Markdown          7 hrs 23 mins         >>>>>>>>>>>--------------   45.08 %
+Java              3 hrs 4 mins          >>>>>--------------------   18.76 %
+Other             2 hrs 5 mins          >>>----------------------   12.71 %
 ```
 
 <!--END_SECTION:waka-->
